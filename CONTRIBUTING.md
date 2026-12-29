@@ -6,7 +6,8 @@ Thanks for helping make **Awesome eSIM** better. Please make sure your pull requ
 - **Format:** `- [Name](https://link) - Short description ending with a period.` Keep descriptions neutral and factual: no marketing claims, prices or superlatives.
 - **Placement:** add the entry at the end of the most relevant section.
 - **Quality:** the link must work, the project must be relevant to eSIM / eUICC / SIM provisioning or eSIM connectivity, and open-source projects should be actively maintained (a commit in the last 12 months) with a README in English.
-- **Providers welcome on equal terms:** any eSIM provider may add its public API docs, SDKs or open-source tools. Plan listings, referral links and coupon codes are not accepted.
+- **Providers welcome on equal terms:** any eSIM provider may add its public API docs, SDKs, open-source tools, Telegram bots or other chat apps. Plan listings, referral links and coupon codes are not accepted.
+- **Telegram bots and chat apps:** any eSIM provider may add its public Telegram bot or chat app to this section. Link directly to the bot or app without referral or tracking parameters, describe what it does, and disclose your affiliation in the pull request.
 - **No duplicates.** Search the list first.
 - Check your spelling and grammar, and remove trailing whitespace.
 

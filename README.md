@@ -17,6 +17,7 @@ eSIM lets a device download a mobile operator profile instead of using a plastic
 - [Free tools](#free-tools)
 - [MCP servers](#mcp-servers)
 - [Comparison sites](#comparison-sites)
+- [Telegram bots and chat apps](#telegram-bots-and-chat-apps)
 - [Related lists](#related-lists)
 
 ## Open-source tools
@@ -105,6 +106,12 @@ Model Context Protocol servers that let AI assistants query eSIM providers.
 - [Sim Compared](https://simcompared.com/) - Comparison of travel eSIM plans, carrier roaming passes and local SIMs by destination.
 - [myesimcompare](https://myesimcompare.com/) - Travel eSIM plan comparison by destination, in English, French, German and Japanese.
 - [Expavid](https://expavid.com/) - Travel eSIM plan comparison by destination, price, data, and validity, with a public per-country price index.
+
+## Telegram bots and chat apps
+
+Telegram bots and other chat apps for getting and managing eSIMs. This section is open to every eSIM provider; entries are accepted on the same terms.
+
+- [NXTL eSIM bot](https://t.me/NXTLeSIMBot) - Official Telegram bot (@NXTLeSIMBot) for buying NXTL travel data eSIMs, topping up, checking usage and managing eSIMs.
 
 ## Related lists
 
